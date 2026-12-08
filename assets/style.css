@@ -1074,7 +1074,7 @@ body {
 .pm-hero-photo .hero-badge-bottom-right { bottom: -18px; right: -14px; }
 
 /* Announcement strip */
-.pm-notice { background: var(--pm-plum); color: #fff; }
+.pm-notice { background: #106eab; color: #fff; }
 .pm-notice p { margin: 0; padding: 14px 0; font-size: 15.5px; line-height: 1.5; text-align: center; }
 .entry-content .pm-notice a { color: #fff; font-weight: 700; text-underline-offset: 3px; }
 
